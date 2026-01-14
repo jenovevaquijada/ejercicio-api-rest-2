@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ghibli API - POO & Async</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; padding: 20px; background-color: #f4f7f6; }
+        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .btn-group { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+        button { padding: 10px 15px; border: none; border-radius: 6px; cursor: pointer; background: #2c3e50; color: white; transition: 0.3s; }
+        button:hover { background: #34495e; }
+        #salida { background: #272822; color: #f8f8f2; padding: 15px; border-radius: 8px; overflow-x: auto; min-height: 100px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Studio Ghibli Film Database</h1>
+        <p>Selecciona una opción para consultar la API (revisa también la consola F12):</p>
+        
+        <div class="btn-group">
+            <button onclick="controlador('titulosDirectores')">Títulos y Directores</button>
+            <button onclick="controlador('titulosAnio')">Títulos y Año</button>
+            <button onclick="controlador('filtrarAnio')">Filtrar por Año</button>
+            <button onclick="controlador('titulosDesc')">Títulos y Descripción</button>
+            <button onclick="controlador('ids')">Listar IDs</button>
+        </div>
+
+        <pre id="salida">Los resultados aparecerán aquí...</pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
